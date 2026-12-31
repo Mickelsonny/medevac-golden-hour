@@ -1,5 +1,7 @@
 package Medevac {
     private import ScalarValues::*;
+    private import RequirementDerivation::*;
+    private import SequenceFunctions::*;
 
     // Structure
     part def Helicopter {
@@ -47,7 +49,7 @@ package Medevac {
 
     // Mission requirement
     requirement def <'SYS-1'> GoldenHour {
-        doc /* At least 75% of urgent patients are handed off within 60 minutes of the request. */
+        doc /* At least 75% of urgent patients shall be handed off at a hospital within 60 minutes of the request. */
         subject system : MedevacSystem;
         require constraint { system.percentUrgentOnTime >= 75.0 }
     }
@@ -73,6 +75,45 @@ package Medevac {
         subject mission : Mission;
         require constraint { mission.handoffMin <= 5.0 }
     }
+    
+    #derivation connection def GoldenHour_Derivation {
+        end #original goldenHour : GoldenHour;
+        end #derive prepare : PrepareBudget;
+        end #derive outbound : OutboundBudget;
+        end #derive load : LoadBudget;
+        end #derive inbound : InboundBudget;
+        end #derive handoff : HandoffBudget;
+    }
 
-    // To do: add SYS-2, SYS-3 and a verification case for each test.
+    // Resilience requirements
+    requirement def <'SYS-2'> ForwardTeamLoss {
+        doc /* With the forward surgical team unavailable, at least 50% of urgent patients shall be handed off within 60 minutes. */
+        subject system : MedevacSystem;
+        assume constraint { isEmpty(system.forwardTeam) }
+        require constraint { system.percentUrgentOnTime >= 50.0 }
+    }
+    requirement def <'SYS-3'> HelicopterLoss {
+        doc /* With exactly one helicopter fewer than the starting fleet, the SYS-1 percentage shall fall by no more than 15 percentage points. */
+        subject system : MedevacSystem;
+        attribute startingFleet : Integer;
+        attribute startingPercent : Real;
+        assume constraint { size(system.helicopters) == startingFleet - 1 }
+        require constraint { startingPercent - system.percentUrgentOnTime <= 15.0 }
+    }
+
+    // TODO: Add MOD-1 to MOD-6 and verification cases for T2 to T6.
+
+    // Verification cases
+    verification def <'T1'> SingleMissionOpen {
+        doc /* 1 call, 1 helicopter, forward team open. Expected response time(s): 57.5 min. */
+        subject mission: Mission;
+        objective {
+            verify requirement prepare : PrepareBudget;
+            verify requirement outbound : OutboundBudget;
+            verify requirement load : LoadBudget;
+            verify requirement inbound : InboundBudget;
+            verify requirement handoff : HandoffBudget;
+        }
+        // TODO: Verify MOD-1 after it is added.
+    }
 }

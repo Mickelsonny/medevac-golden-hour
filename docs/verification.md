@@ -3,7 +3,7 @@
 ## Tests
 T1 to T4 use `testMode = true` and `variability = false`. Test calls arrive 1 minute apart from the east zone; the last is urgent and the rest are routine. Read times from the AnyLogic console.
 
-| ID | Setup | Expected response times | Actual | Pass? | Commit |
+| ID | Setup | Expected response time(s) | Actual | Pass? | Commit |
 |---|---|---|---|---|---|
 | T1 | 1 call, 1 helicopter, forward team open | 57.5 min | | | |
 | T2 | Same, forward team closed | 65.0 min | | | |

@@ -17,6 +17,8 @@ IDs here match `sysml/medevac.sysml`. Set the targets before running experiments
 | SYS-1.5 | Hand off | 5 | |
 | | **Total** | **60** | No margin, and no time waiting for a helicopter |
 
+Verified by T1. The budget assumes the forward team is open. With it closed, the east zone flight to the main hospital takes 15 minutes, which fails SYS-1.4 by 5 minutes; SYS-2 covers that case.
+
 The empty margin is a real finding. A mission that meets every budget only on average will miss 60 minutes much of the time.
 
 ## Resilience requirements
@@ -25,7 +27,7 @@ Targets are set by this project, not taken from a source.
 | ID | Requirement | Verified by |
 |---|---|---|
 | SYS-2 | With the forward surgical team unavailable, at least 50% of urgent patients shall be handed off within 60 minutes. | E2 |
-| SYS-3 | With one helicopter fewer than the starting fleet, the SYS-1 percentage shall fall by no more than 15 percentage points. | E2 |
+| SYS-3 | With exactly one helicopter fewer than the starting fleet, the SYS-1 percentage shall fall by no more than 15 percentage points. | E2 |
 
 ## Model requirements
 | ID | Requirement | Verified by |
