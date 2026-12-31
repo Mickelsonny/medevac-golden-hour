@@ -1,6 +1,6 @@
 # Golden Hour: MEDEVAC System Model
 
-A model-based systems engineering study of military medical evacuation. It asks what it takes to get urgent casualties to a hospital within 60 minutes when a forward surgical team or helicopter is unavailable.
+A model-based systems engineering (MBSE) study of military medical evacuation. It asks what it takes to get urgent casualties to a hospital within 60 minutes when a forward surgical team or helicopter is unavailable.
 
 **Status:** in development. No results yet.
 
