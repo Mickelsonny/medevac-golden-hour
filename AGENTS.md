@@ -20,14 +20,15 @@ MBSE study of military medical evacuation against the 60-minute "golden hour". S
 - `docs/experiments.md`: experiments E1 to E4 and the run log
 - `docs/traceability.md`: requirement to SysML, AnyLogic and test
 - `verification/reference_model.py`: independent Python check
-- `model/`: AnyLogic project (not built yet)
+- `model/`: AnyLogic project (`MedevacGoldenHour`)
 - `results/`: exported data and charts
 
 # Current goal
-M1: build a single mission in AnyLogic. It should print 57.5 min (T1), then 65.0 min with the forward team closed (T2).
+M2: add parameters, map coordinates and the flight time function in AnyLogic. Done when T1 passes at 57.5 min and T2 at 65.0 min.
+
+Done: M1, a single mission in AnyLogic.
 
 Later milestones:
-- M2: parameters, map coordinates and flight time function (T1, T2)
 - M3: helicopter pool, return to base and queue (T3)
 - M4: urgency levels and dispatch rule (T4)
 - M5: random calls and times (T5, T6)
