@@ -56,9 +56,6 @@
 			</Parameter>
 			<Parameter>
 				<ParameterName>forwardOpen</ParameterName>
-				<ParameterValue Class="CodeValue">
-					<Code><![CDATA[false]]></Code>
-				</ParameterValue>
 			</Parameter>
 			<Parameter>
 				<ParameterName>variability</ParameterName>
@@ -74,6 +71,9 @@
 			</Parameter>
 			<Parameter>
 				<ParameterName>testCalls</ParameterName>
+				<ParameterValue Class="CodeValue">
+					<Code><![CDATA[2]]></Code>
+				</ParameterValue>
 			</Parameter>
 		</Parameters>
 		<PresentationProperties>

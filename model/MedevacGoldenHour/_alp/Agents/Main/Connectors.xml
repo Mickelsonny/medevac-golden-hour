@@ -1,7 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Connectors>
 	<Connector>
-		<Id>1798758326248</Id>
+		<Id>1798758331769</Id>
+		<Name><![CDATA[connector1]]></Name>
+		<X>280</X>
+		<Y>-150</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>flyToPickup</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>in</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>prepare</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>out</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>0</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>-60</X>
+				<Y>0</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798758336047</Id>
+		<Name><![CDATA[connector2]]></Name>
+		<X>380</X>
+		<Y>-150</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>load</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>in</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>flyToPickup</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>out</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>0</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>-60</X>
+				<Y>0</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798758340292</Id>
+		<Name><![CDATA[connector3]]></Name>
+		<X>480</X>
+		<Y>-150</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>flyToHospital</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>in</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>load</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>out</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>0</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>-60</X>
+				<Y>0</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798758343793</Id>
+		<Name><![CDATA[connector4]]></Name>
+		<X>580</X>
+		<Y>-150</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>handOff</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>in</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>flyToHospital</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>out</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>0</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>-60</X>
+				<Y>0</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798842652812</Id>
 		<Name><![CDATA[connector]]></Name>
 		<X>0</X>
 		<Y>0</Y>
@@ -20,6 +192,49 @@
 		<SourceConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
 			<ClassName>Delay</ClassName>
+			<ItemName>in</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>seizeHelicopter</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Seize</ClassName>
+			<ItemName>out</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>180</X>
+				<Y>-150</Y>
+			</Point>
+			<Point>
+				<X>120</X>
+				<Y>-150</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798842652814</Id>
+		<Name><![CDATA[connector6]]></Name>
+		<X>0</X>
+		<Y>0</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>seizeHelicopter</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Seize</ClassName>
 			<ItemName>in</ItemName>
 		</SourceConnectableItemReference>
 		<TargetEmbeddedObjectReference>
@@ -44,10 +259,10 @@
 		</Points>
 	</Connector>
 	<Connector>
-		<Id>1798758331769</Id>
-		<Name><![CDATA[connector1]]></Name>
-		<X>0</X>
-		<Y>0</Y>
+		<Id>1798842780830</Id>
+		<Name><![CDATA[connector8]]></Name>
+		<X>680</X>
+		<Y>-150</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -58,7 +273,7 @@
 		<SourceEmbeddedObjectReference>
 			<PackageName>medevacgoldenhour</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>flyToPickup</ItemName>
+			<ItemName>returnToBase</ItemName>
 		</SourceEmbeddedObjectReference>
 		<SourceConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -66,138 +281,9 @@
 			<ItemName>in</ItemName>
 		</SourceConnectableItemReference>
 		<TargetEmbeddedObjectReference>
-			<PackageName>medevacgoldenhour</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>prepare</ItemName>
-		</TargetEmbeddedObjectReference>
-		<TargetConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Delay</ClassName>
-			<ItemName>out</ItemName>
-		</TargetConnectableItemReference>
-		<Points>
-			<Point>
-				<X>180</X>
-				<Y>-150</Y>
-			</Point>
-			<Point>
-				<X>120</X>
-				<Y>-150</Y>
-			</Point>
-		</Points>
-	</Connector>
-	<Connector>
-		<Id>1798758336047</Id>
-		<Name><![CDATA[connector2]]></Name>
-		<X>0</X>
-		<Y>0</Y>
-		<Label>
-			<X>10</X>
-			<Y>0</Y>
-		</Label>
-		<PublicFlag>false</PublicFlag>
-		<PresentationFlag>true</PresentationFlag>
-		<ShowLabel>false</ShowLabel>
-		<SourceEmbeddedObjectReference>
-			<PackageName>medevacgoldenhour</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>load</ItemName>
-		</SourceEmbeddedObjectReference>
-		<SourceConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Delay</ClassName>
-			<ItemName>in</ItemName>
-		</SourceConnectableItemReference>
-		<TargetEmbeddedObjectReference>
-			<PackageName>medevacgoldenhour</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>flyToPickup</ItemName>
-		</TargetEmbeddedObjectReference>
-		<TargetConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Delay</ClassName>
-			<ItemName>out</ItemName>
-		</TargetConnectableItemReference>
-		<Points>
-			<Point>
-				<X>280</X>
-				<Y>-150</Y>
-			</Point>
-			<Point>
-				<X>220</X>
-				<Y>-150</Y>
-			</Point>
-		</Points>
-	</Connector>
-	<Connector>
-		<Id>1798758340292</Id>
-		<Name><![CDATA[connector3]]></Name>
-		<X>0</X>
-		<Y>0</Y>
-		<Label>
-			<X>10</X>
-			<Y>0</Y>
-		</Label>
-		<PublicFlag>false</PublicFlag>
-		<PresentationFlag>true</PresentationFlag>
-		<ShowLabel>false</ShowLabel>
-		<SourceEmbeddedObjectReference>
-			<PackageName>medevacgoldenhour</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>flyToHospital</ItemName>
-		</SourceEmbeddedObjectReference>
-		<SourceConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Delay</ClassName>
-			<ItemName>in</ItemName>
-		</SourceConnectableItemReference>
-		<TargetEmbeddedObjectReference>
-			<PackageName>medevacgoldenhour</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>load</ItemName>
-		</TargetEmbeddedObjectReference>
-		<TargetConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Delay</ClassName>
-			<ItemName>out</ItemName>
-		</TargetConnectableItemReference>
-		<Points>
-			<Point>
-				<X>380</X>
-				<Y>-150</Y>
-			</Point>
-			<Point>
-				<X>320</X>
-				<Y>-150</Y>
-			</Point>
-		</Points>
-	</Connector>
-	<Connector>
-		<Id>1798758343793</Id>
-		<Name><![CDATA[connector4]]></Name>
-		<X>0</X>
-		<Y>0</Y>
-		<Label>
-			<X>10</X>
-			<Y>0</Y>
-		</Label>
-		<PublicFlag>false</PublicFlag>
-		<PresentationFlag>true</PresentationFlag>
-		<ShowLabel>false</ShowLabel>
-		<SourceEmbeddedObjectReference>
 			<PackageName>medevacgoldenhour</PackageName>
 			<ClassName>Main</ClassName>
 			<ItemName>handOff</ItemName>
-		</SourceEmbeddedObjectReference>
-		<SourceConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Delay</ClassName>
-			<ItemName>in</ItemName>
-		</SourceConnectableItemReference>
-		<TargetEmbeddedObjectReference>
-			<PackageName>medevacgoldenhour</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>flyToHospital</ItemName>
 		</TargetEmbeddedObjectReference>
 		<TargetConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -206,20 +292,63 @@
 		</TargetConnectableItemReference>
 		<Points>
 			<Point>
-				<X>480</X>
-				<Y>-150</Y>
+				<X>0</X>
+				<Y>0</Y>
 			</Point>
 			<Point>
-				<X>420</X>
-				<Y>-150</Y>
+				<X>-60</X>
+				<Y>0</Y>
 			</Point>
 		</Points>
 	</Connector>
 	<Connector>
-		<Id>1798758407159</Id>
+		<Id>1798842982765</Id>
 		<Name><![CDATA[connector5]]></Name>
-		<X>0</X>
-		<Y>0</Y>
+		<X>720</X>
+		<Y>-150</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>returnToBase</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Delay</ClassName>
+			<ItemName>out</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>medevacgoldenhour</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>releaseHelicopter</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Release</ClassName>
+			<ItemName>in</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>0</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>60</X>
+				<Y>0</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798842995871</Id>
+		<Name><![CDATA[connector7]]></Name>
+		<X>890</X>
+		<Y>-150</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -240,21 +369,21 @@
 		<TargetEmbeddedObjectReference>
 			<PackageName>medevacgoldenhour</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>handOff</ItemName>
+			<ItemName>releaseHelicopter</ItemName>
 		</TargetEmbeddedObjectReference>
 		<TargetConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Delay</ClassName>
+			<ClassName>Release</ClassName>
 			<ItemName>out</ItemName>
 		</TargetConnectableItemReference>
 		<Points>
 			<Point>
-				<X>590</X>
-				<Y>-150</Y>
+				<X>0</X>
+				<Y>0</Y>
 			</Point>
 			<Point>
-				<X>520</X>
-				<Y>-150</Y>
+				<X>-70</X>
+				<Y>0</Y>
 			</Point>
 		</Points>
 	</Connector>
