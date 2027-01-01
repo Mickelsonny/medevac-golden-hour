@@ -38,7 +38,44 @@
 				<Alignment>LEFT</Alignment>
 			</Text>
 		</Presentation>
-		<Parameters/>
+		<Parameters>
+			<Parameter>
+				<ParameterName>nHelicopters</ParameterName>
+				<ParameterValue Class="CodeValue">
+					<Code><![CDATA[1]]></Code>
+				</ParameterValue>
+			</Parameter>
+			<Parameter>
+				<ParameterName>callsPerHour</ParameterName>
+			</Parameter>
+			<Parameter>
+				<ParameterName>prepMean</ParameterName>
+			</Parameter>
+			<Parameter>
+				<ParameterName>urgentFirst</ParameterName>
+			</Parameter>
+			<Parameter>
+				<ParameterName>forwardOpen</ParameterName>
+				<ParameterValue Class="CodeValue">
+					<Code><![CDATA[false]]></Code>
+				</ParameterValue>
+			</Parameter>
+			<Parameter>
+				<ParameterName>variability</ParameterName>
+				<ParameterValue Class="CodeValue">
+					<Code><![CDATA[false]]></Code>
+				</ParameterValue>
+			</Parameter>
+			<Parameter>
+				<ParameterName>testMode</ParameterName>
+				<ParameterValue Class="CodeValue">
+					<Code><![CDATA[true]]></Code>
+				</ParameterValue>
+			</Parameter>
+			<Parameter>
+				<ParameterName>testCalls</ParameterName>
+			</Parameter>
+		</Parameters>
 		<PresentationProperties>
 			<EnableZoomAndPanning>true</EnableZoomAndPanning>
 			<ExecutionMode>realTimeScaled</ExecutionMode>
