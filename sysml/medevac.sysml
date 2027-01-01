@@ -25,6 +25,15 @@ package Medevac {
         attribute loadMin : Real;
         attribute inboundMin : Real;
         attribute handoffMin : Real;
+
+        // Clock readings and the response time the model reports
+        attribute requestedAt : Real;
+        attribute handedOffAt : Real;
+        attribute responseMin : Real;
+
+        // The system flying the mission and the hospital it delivers to
+        ref part system : MedevacSystem;
+        ref part destination : Hospital;
     }
 
     // Behavior
@@ -101,19 +110,39 @@ package Medevac {
         require constraint { startingPercent - system.percentUrgentOnTime <= 15.0 }
     }
 
-    // TODO: Add MOD-1 to MOD-6 and verification cases for T2 to T6.
+    // Model requirements
+    requirement def <'MOD-1'> ResponseClock {
+        doc /* The clock shall start at the request and stop at handoff. */
+        subject mission : Mission;
+        require constraint { mission.responseMin == mission.handedOffAt - mission.requestedAt }
+    }
+    requirement def <'MOD-2'> ForwardTeamClosure {
+        doc /* Closing the forward team shall send patients to the main hospital. */
+        subject mission : Mission;
+        assume constraint { isEmpty(mission.system.forwardTeam) }
+        require constraint { mission.destination == mission.system.mainHospital }
+    }
 
     // Verification cases
     verification def <'T1'> SingleMissionOpen {
         doc /* 1 call, 1 helicopter, forward team open. Expected response time(s): 57.5 min. */
         subject mission: Mission;
+        assert constraint teamOpen { notEmpty(mission.system.forwardTeam) }
         objective {
             verify requirement prepare : PrepareBudget;
             verify requirement outbound : OutboundBudget;
             verify requirement load : LoadBudget;
             verify requirement inbound : InboundBudget;
             verify requirement handoff : HandoffBudget;
+            verify requirement clock : ResponseClock; // MOD-1
         }
-        // TODO: Verify MOD-1 after it is added.
+    }
+    verification def <'T2'> SingleMissionClosed {
+        doc /* Same, forward team closed. Expected response time(s): 65.0 min. */
+        subject mission : Mission;
+        assert constraint teamClosed { isEmpty(mission.system.forwardTeam) }
+        objective {
+            verify requirement closure : ForwardTeamClosure; // MOD-2
+        }
     }
 }
