@@ -28,7 +28,9 @@ package Medevac {
 
         // Clock readings and the response time the model reports
         attribute requestedAt : Real;
+        attribute startedAt : Real;
         attribute handedOffAt : Real;
+        attribute returnedAt : Real;
         attribute responseMin : Real;
 
         // The system flying the mission and the hospital it delivers to
@@ -122,6 +124,13 @@ package Medevac {
         assume constraint { isEmpty(mission.system.forwardTeam) }
         require constraint { mission.destination == mission.system.mainHospital }
     }
+    requirement def <'MOD-3'> HelicopterOccupancy {
+        doc /* A helicopter shall serve one request at a time and be unavailable until it returns to base. */
+        subject mission : Mission;
+        // Last mission flown by the same helicopter
+        ref part previous : Mission;
+        require constraint { mission.startedAt >= previous.returnedAt }
+    }
 
     // Verification cases
     verification def <'T1'> SingleMissionOpen {
@@ -129,12 +138,15 @@ package Medevac {
         subject mission: Mission;
         assert constraint teamOpen { notEmpty(mission.system.forwardTeam) }
         objective {
+            // SYS-1.1, SYS-1.2, SYS-1.3, SYS-1.4, SYS-1.5
             verify requirement prepare : PrepareBudget;
             verify requirement outbound : OutboundBudget;
             verify requirement load : LoadBudget;
             verify requirement inbound : InboundBudget;
             verify requirement handoff : HandoffBudget;
-            verify requirement clock : ResponseClock; // MOD-1
+
+            // MOD-1
+            verify requirement clock : ResponseClock;
         }
     }
     verification def <'T2'> SingleMissionClosed {
@@ -142,7 +154,18 @@ package Medevac {
         subject mission : Mission;
         assert constraint teamClosed { isEmpty(mission.system.forwardTeam) }
         objective {
-            verify requirement closure : ForwardTeamClosure; // MOD-2
+            // MOD-2
+            verify requirement closure : ForwardTeamClosure;
+        }
+    }
+    verification def <'T3'> TwoMissionsFirstCome {
+        doc /* 2 calls, 1 helicopter, open, first come. Expected response time(s): 57.5, then 121.5 min. */
+        subject mission : Mission;
+        assert constraint oneHelicopter { size(mission.system.helicopters) == 1 }
+        assert constraint teamOpen { notEmpty(mission.system.forwardTeam) }
+        objective {
+            // MOD-3
+            verify requirement occupancy : HelicopterOccupancy;
         }
     }
 }

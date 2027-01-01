@@ -12,7 +12,7 @@
 | SYS-3 | `HelicopterLoss` | `nHelicopters` | E2 | | Not run |
 | MOD-1 | `ResponseClock` | `receivedAt`, code B | T1 | 57.5 min | Pass |
 | MOD-2 | `ForwardTeamClosure` | `hospitalX` | T2 | 65.0 min | Pass |
-| MOD-3 | | `seizeHelicopter`, `returnToBase` | T3 | | Not run |
+| MOD-3 | `HelicopterOccupancy` | `seizeHelicopter`, `returnToBase` | T3 | 57.5, then 121.5 min | Pass |
 | MOD-4 | | Task priority | T4 | | Not run |
 | MOD-5 | | Experiment seed | T5 | | Not run |
 | MOD-6 | | Whole model | T6 | | Not run |
