@@ -278,7 +278,7 @@ if (testMode) {
 			<Parameter>
 				<Name><![CDATA[delayTime]]></Name>
 				<Value Class="CodeUnitValue">
-					<Code><![CDATA[prepMean]]></Code>
+					<Code><![CDATA[variability ? normal(0, 1000, prepMean, 5) : prepMean]]></Code>
 					<Unit Class="TimeUnits">MINUTE</Unit>
 				</Value>
 			</Parameter>
@@ -460,7 +460,7 @@ if (testMode) {
 			<Parameter>
 				<Name><![CDATA[delayTime]]></Name>
 				<Value Class="CodeUnitValue">
-					<Code><![CDATA[10]]></Code>
+					<Code><![CDATA[variability ? triangular(5, 15, 10) : 10]]></Code>
 					<Unit Class="TimeUnits">MINUTE</Unit>
 				</Value>
 			</Parameter>
@@ -642,7 +642,7 @@ if (testMode) {
 			<Parameter>
 				<Name><![CDATA[delayTime]]></Name>
 				<Value Class="CodeUnitValue">
-					<Code><![CDATA[5]]></Code>
+					<Code><![CDATA[variability ? normal(0, 1000, 5, 2) : 5]]></Code>
 					<Unit Class="TimeUnits">MINUTE</Unit>
 				</Value>
 			</Parameter>

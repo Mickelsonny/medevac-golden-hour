@@ -1,5 +1,141 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Experiments>
+	<ParamVariationExperiment ActiveObjectClassId="1798757419894">
+		<Id>1798871209922</Id>
+		<Name><![CDATA[ParametersVariation]]></Name>
+		<CommandLineArguments/>
+		<MaximumMemory>1024</MaximumMemory>
+		<RandomNumberGenerationType>randomSeed</RandomNumberGenerationType>
+		<CustomGeneratorCode>new Random()</CustomGeneratorCode>
+		<AfterSimulationRunCode>if (root.urgentTotal &gt; 0) pct.add(100.0 * root.urgentOnTime / root.urgentTotal);</AfterSimulationRunCode>
+		<SeedValue>1</SeedValue>
+		<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
+		<VmArgs/>
+		<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
+		<AnalysisData>
+			<Statistics>
+				<Id>1798871645726</Id>
+				<Name><![CDATA[pct]]></Name>
+				<X>0</X>
+				<Y>600</Y>
+				<Label>
+					<X>15</X>
+					<Y>0</Y>
+				</Label>
+				<PublicFlag>false</PublicFlag>
+				<PresentationFlag>true</PresentationFlag>
+				<ShowLabel>true</ShowLabel>
+				<AutoUpdate>true</AutoUpdate>
+				<RecurrenceProperties>
+					<Id>1798871645724</Id>
+					<OccurrenceAtTime>true</OccurrenceAtTime>
+					<OccurrenceDate>1798876800000</OccurrenceDate>
+					<OccurrenceTime Class="CodeUnitValue">
+						<Code><![CDATA[0]]></Code>
+						<Unit Class="TimeUnits">MINUTE</Unit>
+					</OccurrenceTime>
+					<RecurrenceCode Class="CodeUnitValue">
+						<Code><![CDATA[1]]></Code>
+						<Unit Class="TimeUnits">MINUTE</Unit>
+					</RecurrenceCode>
+				</RecurrenceProperties>
+				<Discrete>true</Discrete>
+			</Statistics>
+		</AnalysisData>
+		<AfterIterationCode>traceln(pct.mean() + "% from " + pct.count() + " runs");
+pct.reset();</AfterIterationCode>
+		<AllowParallelEvaluations>false</AllowParallelEvaluations>
+		<UseFreeformParameters>false</UseFreeformParameters>
+		<NumberOfRuns>10</NumberOfRuns>
+		<FreeformParamValue>
+			<Id>1798773878893</Id>
+		</FreeformParamValue>
+		<FreeformParamValue>
+			<Id>1798773904917</Id>
+		</FreeformParamValue>
+		<FreeformParamValue>
+			<Id>1798773927113</Id>
+		</FreeformParamValue>
+		<FreeformParamValue>
+			<Id>1798773939533</Id>
+		</FreeformParamValue>
+		<FreeformParamValue>
+			<Id>1798773960103</Id>
+		</FreeformParamValue>
+		<FreeformParamValue>
+			<Id>1798773972524</Id>
+		</FreeformParamValue>
+		<FreeformParamValue>
+			<Id>1798773990991</Id>
+		</FreeformParamValue>
+		<FreeformParamValue>
+			<Id>1798774001871</Id>
+		</FreeformParamValue>
+		<RangeVariationParamValue>
+			<Id>1798773878893</Id>
+			<Type><![CDATA[RANGE]]></Type>
+			<From Class="CodeValue">
+				<Code><![CDATA[1]]></Code>
+			</From>
+			<To Class="CodeValue">
+				<Code><![CDATA[4]]></Code>
+			</To>
+			<Step Class="CodeValue">
+				<Code><![CDATA[1]]></Code>
+			</Step>
+		</RangeVariationParamValue>
+		<RangeVariationParamValue>
+			<Id>1798773904917</Id>
+			<Type><![CDATA[FIXED]]></Type>
+		</RangeVariationParamValue>
+		<RangeVariationParamValue>
+			<Id>1798773927113</Id>
+			<Type><![CDATA[FIXED]]></Type>
+		</RangeVariationParamValue>
+		<RangeVariationParamValue>
+			<Id>1798773939533</Id>
+			<Type><![CDATA[FIXED]]></Type>
+		</RangeVariationParamValue>
+		<RangeVariationParamValue>
+			<Id>1798773960103</Id>
+			<Type><![CDATA[FIXED]]></Type>
+		</RangeVariationParamValue>
+		<RangeVariationParamValue>
+			<Id>1798773972524</Id>
+			<Type><![CDATA[FIXED]]></Type>
+		</RangeVariationParamValue>
+		<RangeVariationParamValue>
+			<Id>1798773990991</Id>
+			<Type><![CDATA[FIXED]]></Type>
+		</RangeVariationParamValue>
+		<RangeVariationParamValue>
+			<Id>1798774001871</Id>
+			<Type><![CDATA[FIXED]]></Type>
+		</RangeVariationParamValue>
+		<ModelTimeProperties>
+			<StopOption>Stop at specified time</StopOption>
+			<InitialDate>1798675200000</InitialDate>
+			<InitialTime>0.0</InitialTime>
+			<FinalDate>1798934400000</FinalDate>
+			<FinalTime>4320.0</FinalTime>
+		</ModelTimeProperties>
+		<PresentationProperties>
+			<EnableZoomAndPanning>true</EnableZoomAndPanning>
+			<Title>MedevacGoldenHour : ParametersVariation</Title>
+			<EnableDeveloperPanel>true</EnableDeveloperPanel>
+			<ShowDeveloperPanelOnStart>false</ShowDeveloperPanelOnStart>
+		</PresentationProperties>
+		<ReplicationsProperties>
+			<UseReplication>true</UseReplication>
+			<FixedReplicationsNumber>true</FixedReplicationsNumber>
+			<ReplicationPerIteration>300</ReplicationPerIteration>
+			<MinimumReplication>2</MinimumReplication>
+			<MaximumReplication>10</MaximumReplication>
+			<ConfidenceLevel>LEVEL_80</ConfidenceLevel>
+			<ErrorPercent>0.5</ErrorPercent>
+			<ExpressionForConfidenceComputation>0</ExpressionForConfidenceComputation>
+		</ReplicationsProperties>
+	</ParamVariationExperiment>
 	<SimulationExperiment ActiveObjectClassId="1798757419894">
 		<Id>1798757419900</Id>
 		<Name><![CDATA[Simulation]]></Name>
@@ -7,6 +143,7 @@
 		<MaximumMemory>512</MaximumMemory>
 		<RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
 		<CustomGeneratorCode>new Random()</CustomGeneratorCode>
+		<AfterSimulationRunCode>traceln(root.urgentOnTime + " of " + root.urgentTotal + ", mean " + root.urgentTimes.mean());</AfterSimulationRunCode>
 		<SeedValue>1</SeedValue>
 		<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
 		<VmArgs/>
@@ -41,9 +178,6 @@
 		<Parameters>
 			<Parameter>
 				<ParameterName>nHelicopters</ParameterName>
-				<ParameterValue Class="CodeValue">
-					<Code><![CDATA[1]]></Code>
-				</ParameterValue>
 			</Parameter>
 			<Parameter>
 				<ParameterName>callsPerHour</ParameterName>
@@ -53,46 +187,34 @@
 			</Parameter>
 			<Parameter>
 				<ParameterName>urgentFirst</ParameterName>
-				<ParameterValue Class="CodeValue">
-					<Code><![CDATA[true]]></Code>
-				</ParameterValue>
 			</Parameter>
 			<Parameter>
 				<ParameterName>forwardOpen</ParameterName>
 			</Parameter>
 			<Parameter>
 				<ParameterName>variability</ParameterName>
-				<ParameterValue Class="CodeValue">
-					<Code><![CDATA[false]]></Code>
-				</ParameterValue>
 			</Parameter>
 			<Parameter>
 				<ParameterName>testMode</ParameterName>
-				<ParameterValue Class="CodeValue">
-					<Code><![CDATA[true]]></Code>
-				</ParameterValue>
 			</Parameter>
 			<Parameter>
 				<ParameterName>testCalls</ParameterName>
-				<ParameterValue Class="CodeValue">
-					<Code><![CDATA[3]]></Code>
-				</ParameterValue>
 			</Parameter>
 		</Parameters>
 		<PresentationProperties>
 			<EnableZoomAndPanning>true</EnableZoomAndPanning>
-			<ExecutionMode>realTimeScaled</ExecutionMode>
+			<ExecutionMode>virtualTime</ExecutionMode>
 			<Title>MedevacGoldenHour : Simulation</Title>
 			<EnableDeveloperPanel>true</EnableDeveloperPanel>
 			<ShowDeveloperPanelOnStart>false</ShowDeveloperPanelOnStart>
 			<RealTimeScale>1.0</RealTimeScale>
 		</PresentationProperties>
 		<ModelTimeProperties>
-			<StopOption>Never</StopOption>
+			<StopOption>Stop at specified time</StopOption>
 			<InitialDate>1798675200000</InitialDate>
 			<InitialTime>0.0</InitialTime>
-			<FinalDate>1801353600000</FinalDate>
-			<FinalTime>100.0</FinalTime>
+			<FinalDate>1798934400000</FinalDate>
+			<FinalTime>4320.0</FinalTime>
 		</ModelTimeProperties>
 		<BypassInitialScreen>true</BypassInitialScreen>
 	</SimulationExperiment>
