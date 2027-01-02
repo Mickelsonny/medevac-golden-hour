@@ -10,3 +10,9 @@ double hospitalX()
 return forwardOpen ? 19 : 0;
 /*ALCODEEND*/}
 
+int pickUrgency()
+{/*ALCODESTART::1798850488109*/
+double u = uniform(0, 7);
+return u < 1 ? 3 : (u < 3 ? 2 : 1);
+/*ALCODEEND*/}
+

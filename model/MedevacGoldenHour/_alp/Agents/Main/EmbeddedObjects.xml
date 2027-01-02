@@ -211,10 +211,10 @@
 agent.receivedAt = time();
 if (testMode) {
     agent.zone = 1;
-    // agent.urgency = (nCalls == testCalls) ? 3 : 1;
+    agent.urgency = (nCalls == testCalls) ? 3 : 1;
 } else {
     agent.zone = uniform_discr(0, 2);
-    // agent.urgency = pickUrgency();
+    agent.urgency = pickUrgency();
 }]]></Code>
 				</Value>
 			</Parameter>
@@ -676,7 +676,13 @@ if (testMode) {
 			<Parameter>
 				<Name><![CDATA[onExit]]></Name>
 				<Value Class="CodeValue">
-					<Code><![CDATA[traceln(time() - agent.receivedAt);]]></Code>
+					<Code><![CDATA[double response = time() - agent.receivedAt;
+if (testMode) traceln("urgency " + agent.urgency + ": " + response + " min");
+if (agent.urgency == 3) {
+    urgentTotal++;
+    urgentTimes.add(response);
+    if (response <= 60) urgentOnTime++;
+}]]></Code>
 				</Value>
 			</Parameter>
 			<Parameter>
@@ -1141,6 +1147,9 @@ if (testMode) {
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[priority]]></Name>
+				<Value Class="CodeValue">
+					<Code><![CDATA[urgentFirst ? agent.urgency : 0]]></Code>
+				</Value>
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[taskMayPreemptOtherTasks]]></Name>

@@ -53,6 +53,9 @@
 			</Parameter>
 			<Parameter>
 				<ParameterName>urgentFirst</ParameterName>
+				<ParameterValue Class="CodeValue">
+					<Code><![CDATA[true]]></Code>
+				</ParameterValue>
 			</Parameter>
 			<Parameter>
 				<ParameterName>forwardOpen</ParameterName>
@@ -72,7 +75,7 @@
 			<Parameter>
 				<ParameterName>testCalls</ParameterName>
 				<ParameterValue Class="CodeValue">
-					<Code><![CDATA[2]]></Code>
+					<Code><![CDATA[3]]></Code>
 				</ParameterValue>
 			</Parameter>
 		</Parameters>
