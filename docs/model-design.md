@@ -82,9 +82,9 @@ if (agent.urgency == 3) {
 The request keeps the helicopter while it flies home, but its own clock stops at handoff.
 
 ## Outputs
-- Percent of urgent patients on time: `urgentTotal == 0 ? 0 : 100.0 * urgentOnTime / urgentTotal`
-- Mean urgent time: `urgentTimes.mean()`
-- Fleet use: `helicopters.utilization()`
+- `urgentOnTimePct`, percent of urgent patients on time: `urgentTotal == 0 ? 0 : 100.0 * urgentOnTime / urgentTotal`
+- `urgentMeanMin`, mean urgent time in minutes: `urgentTimes.mean()`
+- `fleetUsePct`, percent of fleet in use: `100.0 * helicopters.utilization()`
 
 Patients still in the system when a run ends are not counted, which makes an overloaded system look better than it is.
 

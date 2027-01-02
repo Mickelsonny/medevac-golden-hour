@@ -24,7 +24,10 @@ MBSE study of military medical evacuation against the 60-minute "golden hour". S
 - `results/`: exported data and charts
 
 # Current goal
-M6: add outputs and one chart in AnyLogic. Done when the model shows percent of urgent patients on time, mean urgent time and fleet use, with one chart, and T1 to T6 still pass.
+Experiments: run E1 to E4 from `docs/experiments.md` with the M6 model. Done when the run log is filled in and SYS-1, SYS-2 and SYS-3 each have a result in `docs/traceability.md`. A failed requirement is a valid result.
+
+Afterwards or alongside:
+- M7: animated helicopters on a map (T1 to T6 still pass). Run the experiments on a committed version, not a half-finished M7 model.
 
 Done:
 - M1: a single mission in AnyLogic
@@ -32,8 +35,6 @@ Done:
 - M3: helicopter pool, return to base and queue (T3 passes)
 - M4: urgency levels and dispatch rule (T4 passes)
 - M5: random calls and times (T5 and T6 pass)
-
-Later milestones:
-- M7: animated helicopters on a map (T1 to T6 still pass)
+- M6: outputs and one chart
 
 The SysML has the SYS and MOD requirements, the time budget and T1 to T6.

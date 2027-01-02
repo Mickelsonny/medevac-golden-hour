@@ -2,7 +2,7 @@
 
 | Requirement | SysML element | AnyLogic element | Test or experiment | Result | Status |
 |---|---|---|---|---|---|
-| SYS-1 | `GoldenHour` | `urgentOnTime` | E1 | | Not run |
+| SYS-1 | `GoldenHour` | `urgentOnTime`, `urgentOnTimePct` | E1 | | Not run |
 | SYS-1.1 | `PrepareBudget` | `prepare` | T1 | 20 min | Pass |
 | SYS-1.2 | `OutboundBudget` | `flyToPickup` | T1 | 15 min | Pass |
 | SYS-1.3 | `LoadBudget` | `load` | T1 | 10 min | Pass |
