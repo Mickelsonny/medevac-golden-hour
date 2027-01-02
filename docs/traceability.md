@@ -14,5 +14,5 @@
 | MOD-2 | `ForwardTeamClosure` | `hospitalX` | T2 | 65.0 min | Pass |
 | MOD-3 | `HelicopterOccupancy` | `seizeHelicopter`, `returnToBase` | T3 | 57.5, then 121.5 min | Pass |
 | MOD-4 | `UrgentPriority` | Task priority | T4 | Routine 57.5, urgent 120.5, routine 186.5 min | Pass |
-| MOD-5 | | Experiment seed | T5 | | Not run |
-| MOD-6 | | Whole model | T6 | | Not run |
+| MOD-5 | `FixedSeedReproducibility` | Experiment seed | T5 | Identical: 5 of 13, mean 64.2 min | Pass |
+| MOD-6 | `IndependentAgreement` | Whole model | T6 | Largest difference 1.7 points | Pass |

@@ -2,6 +2,7 @@ package Medevac {
     private import ScalarValues::*;
     private import RequirementDerivation::*;
     private import SequenceFunctions::*;
+    private import RealFunctions::abs;
 
     // Structure
     part def Helicopter {
@@ -145,6 +146,23 @@ package Medevac {
         assume constraint { routine.startedAt > mission.requestedAt }
         require constraint { mission.startedAt <= routine.startedAt }
     }
+    requirement def <'MOD-5'> FixedSeedReproducibility {
+        doc /* A fixed seed with the same inputs shall reproduce the same outputs. */
+        subject system : MedevacSystem;
+        // The same system run a second time
+        attribute seed : Integer;
+        attribute rerunSeed : Integer;
+        attribute rerunPercent : Real;
+        assume constraint { rerunSeed == seed }
+        require constraint { rerunPercent == system.percentUrgentOnTime }
+    }
+    requirement def <'MOD-6'> IndependentAgreement {
+        doc /* Results shall agree with the independent model within the tolerance in verification.md. */
+        subject system : MedevacSystem;
+        // Result from verification/reference_model.py for the same setup
+        attribute independentPercent : Real;
+        require constraint { abs(system.percentUrgentOnTime - independentPercent) <= 5.0 }
+    }
 
     // Verification cases
     verification def <'T1'> SingleMissionOpen {
@@ -191,6 +209,26 @@ package Medevac {
         objective {
             // MOD-4
             verify requirement priority : UrgentPriority;
+        }
+    }
+    verification def <'T5'> FixedSeedRepeat {
+        doc /* Defaults, same fixed seed, run twice. Expected: identical outputs. */
+        subject system : MedevacSystem;
+        assert constraint twoHelicopters { size(system.helicopters) == 2 }
+        assert constraint teamOpen { notEmpty(system.forwardTeam) }
+        assert constraint firstCome { not system.urgentFirst }
+        objective {
+            // MOD-5
+            verify requirement reproducibility : FixedSeedReproducibility;
+        }
+    }
+    verification def <'T6'> ReferenceComparison {
+        doc /* Defaults, 72 h, 100+ replications, for 1 to 4 helicopters with the forward team open and closed. Expected: mean percent on time within 5 points of the reference table. */
+        subject system : MedevacSystem;
+        assert constraint firstCome { not system.urgentFirst }
+        objective {
+            // MOD-6
+            verify requirement agreement : IndependentAgreement;
         }
     }
 }
