@@ -104,14 +104,88 @@
 		<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
 	</ScaleRuler>
 	<CurrentLevel>1798757419898</CurrentLevel>
+	<Outputs>
+		<Output>
+			<Id>1798875666942</Id>
+			<Name><![CDATA[urgentMeanMin]]></Name>
+			<X>650</X>
+			<Y>450</Y>
+			<Label>
+				<X>15</X>
+				<Y>0</Y>
+			</Label>
+			<PublicFlag>false</PublicFlag>
+			<PresentationFlag>true</PresentationFlag>
+			<ShowLabel>true</ShowLabel>
+			<Type><![CDATA[double]]></Type>
+			<UnitType>NONE</UnitType>
+			<Value Class="CodeValue">
+				<Code><![CDATA[urgentTimes.mean()]]></Code>
+			</Value>
+			<ComputationMoment>ON_SIMULATION_END</ComputationMoment>
+			<ComputationTimeCode Class="CodeUnitValue">
+				<Code/>
+				<Unit Class="TimeUnits">SECOND</Unit>
+			</ComputationTimeCode>
+			<ComputationDate>1798876800000</ComputationDate>
+		</Output>
+		<Output>
+			<Id>1798875675400</Id>
+			<Name><![CDATA[urgentOnTimePct]]></Name>
+			<X>650</X>
+			<Y>425</Y>
+			<Label>
+				<X>15</X>
+				<Y>0</Y>
+			</Label>
+			<PublicFlag>false</PublicFlag>
+			<PresentationFlag>true</PresentationFlag>
+			<ShowLabel>true</ShowLabel>
+			<Type><![CDATA[double]]></Type>
+			<UnitType>NONE</UnitType>
+			<Value Class="CodeValue">
+				<Code><![CDATA[urgentTotal == 0 ? 0 : 100.0 * urgentOnTime / urgentTotal]]></Code>
+			</Value>
+			<ComputationMoment>ON_SIMULATION_END</ComputationMoment>
+			<ComputationTimeCode Class="CodeUnitValue">
+				<Code/>
+				<Unit Class="TimeUnits">SECOND</Unit>
+			</ComputationTimeCode>
+			<ComputationDate>1798876800000</ComputationDate>
+		</Output>
+		<Output>
+			<Id>1798875679611</Id>
+			<Name><![CDATA[fleetUsePct]]></Name>
+			<X>650</X>
+			<Y>475</Y>
+			<Label>
+				<X>15</X>
+				<Y>0</Y>
+			</Label>
+			<PublicFlag>false</PublicFlag>
+			<PresentationFlag>true</PresentationFlag>
+			<ShowLabel>true</ShowLabel>
+			<Type><![CDATA[double]]></Type>
+			<UnitType>NONE</UnitType>
+			<Value Class="CodeValue">
+				<Code><![CDATA[100.0 * helicopters.utilization()]]></Code>
+			</Value>
+			<ComputationMoment>ON_SIMULATION_END</ComputationMoment>
+			<ComputationTimeCode Class="CodeUnitValue">
+				<Code/>
+				<Unit Class="TimeUnits">SECOND</Unit>
+			</ComputationTimeCode>
+			<ComputationDate>1798876800000</ComputationDate>
+		</Output>
+	</Outputs>
 	<Variables xmlns:al="http://anylogic.com"/>
 	<Functions xmlns:al="http://anylogic.com"/>
 	<AnalysisData>
 		<Statistics>
 			<Id>1798850414950</Id>
 			<Name><![CDATA[urgentTimes]]></Name>
-			<X>225</X>
-			<Y>-275</Y>
+			<X>325</X>
+			<Y>185</Y>
 			<Label>
 				<X>15</X>
 				<Y>0</Y>
@@ -153,6 +227,7 @@
 			<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 			<Z>0</Z>
 			<LevelVisibility>DIM_NON_CURRENT</LevelVisibility>
+			<Presentation xmlns:al="http://anylogic.com"/>
 		</Level>
 	</Presentation>
 </ActiveObjectClass>

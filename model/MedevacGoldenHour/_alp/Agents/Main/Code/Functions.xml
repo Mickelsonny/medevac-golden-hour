@@ -5,8 +5,8 @@
 		<ReturnType>double</ReturnType>
 		<Id>1798774492472</Id>
 		<Name><![CDATA[flightMin]]></Name>
-		<X>100</X>
-		<Y>-275</Y>
+		<X>200</X>
+		<Y>185</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -37,8 +37,8 @@
 		<ReturnType>double</ReturnType>
 		<Id>1798774642085</Id>
 		<Name><![CDATA[hospitalX]]></Name>
-		<X>100</X>
-		<Y>-250</Y>
+		<X>200</X>
+		<Y>210</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -53,8 +53,8 @@
 		<ReturnType>int</ReturnType>
 		<Id>1798850488109</Id>
 		<Name><![CDATA[pickUrgency]]></Name>
-		<X>100</X>
-		<Y>-300</Y>
+		<X>200</X>
+		<Y>160</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>

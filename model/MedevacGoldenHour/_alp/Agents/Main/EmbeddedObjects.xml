@@ -3,8 +3,8 @@
 	<EmbeddedObject>
 		<Id>1798758318175</Id>
 		<Name><![CDATA[calls]]></Name>
-		<X>-20</X>
-		<Y>-160</Y>
+		<X>80</X>
+		<Y>300</Y>
 		<Label>
 			<X>-5</X>
 			<Y>-25</Y>
@@ -251,8 +251,8 @@ if (testMode) {
 	<EmbeddedObject>
 		<Id>1798758323139</Id>
 		<Name><![CDATA[prepare]]></Name>
-		<X>180</X>
-		<Y>-170</Y>
+		<X>280</X>
+		<Y>290</Y>
 		<Label>
 			<X>-5</X>
 			<Y>-15</Y>
@@ -342,8 +342,8 @@ if (testMode) {
 	<EmbeddedObject>
 		<Id>1798758327946</Id>
 		<Name><![CDATA[flyToPickup]]></Name>
-		<X>280</X>
-		<Y>-170</Y>
+		<X>380</X>
+		<Y>290</Y>
 		<Label>
 			<X>-5</X>
 			<Y>-15</Y>
@@ -433,8 +433,8 @@ if (testMode) {
 	<EmbeddedObject>
 		<Id>1798758333613</Id>
 		<Name><![CDATA[load]]></Name>
-		<X>380</X>
-		<Y>-170</Y>
+		<X>480</X>
+		<Y>290</Y>
 		<Label>
 			<X>-5</X>
 			<Y>-15</Y>
@@ -524,8 +524,8 @@ if (testMode) {
 	<EmbeddedObject>
 		<Id>1798758339058</Id>
 		<Name><![CDATA[flyToHospital]]></Name>
-		<X>480</X>
-		<Y>-170</Y>
+		<X>580</X>
+		<Y>290</Y>
 		<Label>
 			<X>-5</X>
 			<Y>-15</Y>
@@ -615,8 +615,8 @@ if (testMode) {
 	<EmbeddedObject>
 		<Id>1798758342213</Id>
 		<Name><![CDATA[handOff]]></Name>
-		<X>580</X>
-		<Y>-170</Y>
+		<X>680</X>
+		<Y>290</Y>
 		<Label>
 			<X>-5</X>
 			<Y>-15</Y>
@@ -715,8 +715,8 @@ if (agent.urgency == 3) {
 	<EmbeddedObject>
 		<Id>1798758393335</Id>
 		<Name><![CDATA[done]]></Name>
-		<X>890</X>
-		<Y>-160</Y>
+		<X>990</X>
+		<Y>300</Y>
 		<Label>
 			<X>-10</X>
 			<Y>-20</Y>
@@ -769,8 +769,8 @@ if (agent.urgency == 3) {
 	<EmbeddedObject>
 		<Id>1798842535929</Id>
 		<Name><![CDATA[helicopters]]></Name>
-		<X>180</X>
-		<Y>-60</Y>
+		<X>280</X>
+		<Y>400</Y>
 		<Label>
 			<X>-30</X>
 			<Y>-20</Y>
@@ -1061,8 +1061,8 @@ if (agent.urgency == 3) {
 	<EmbeddedObject>
 		<Id>1798842650550</Id>
 		<Name><![CDATA[seizeHelicopter]]></Name>
-		<X>80</X>
-		<Y>-170</Y>
+		<X>180</X>
+		<Y>290</Y>
 		<Label>
 			<X>-5</X>
 			<Y>-15</Y>
@@ -1274,8 +1274,8 @@ if (agent.urgency == 3) {
 	<EmbeddedObject>
 		<Id>1798842745082</Id>
 		<Name><![CDATA[releaseHelicopter]]></Name>
-		<X>780</X>
-		<Y>-170</Y>
+		<X>880</X>
+		<Y>290</Y>
 		<Label>
 			<X>-10</X>
 			<Y>-15</Y>
@@ -1373,8 +1373,8 @@ if (agent.urgency == 3) {
 	<EmbeddedObject>
 		<Id>1798842778413</Id>
 		<Name><![CDATA[returnToBase]]></Name>
-		<X>680</X>
-		<Y>-170</Y>
+		<X>780</X>
+		<Y>290</Y>
 		<Label>
 			<X>-5</X>
 			<Y>-15</Y>

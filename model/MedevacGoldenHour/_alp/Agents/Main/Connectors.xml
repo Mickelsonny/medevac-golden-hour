@@ -3,8 +3,8 @@
 	<Connector>
 		<Id>1798758331769</Id>
 		<Name><![CDATA[connector1]]></Name>
-		<X>280</X>
-		<Y>-150</Y>
+		<X>380</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -46,8 +46,8 @@
 	<Connector>
 		<Id>1798758336047</Id>
 		<Name><![CDATA[connector2]]></Name>
-		<X>380</X>
-		<Y>-150</Y>
+		<X>480</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -89,8 +89,8 @@
 	<Connector>
 		<Id>1798758340292</Id>
 		<Name><![CDATA[connector3]]></Name>
-		<X>480</X>
-		<Y>-150</Y>
+		<X>580</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -132,8 +132,8 @@
 	<Connector>
 		<Id>1798758343793</Id>
 		<Name><![CDATA[connector4]]></Name>
-		<X>580</X>
-		<Y>-150</Y>
+		<X>680</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -175,8 +175,8 @@
 	<Connector>
 		<Id>1798842652812</Id>
 		<Name><![CDATA[connector]]></Name>
-		<X>0</X>
-		<Y>0</Y>
+		<X>280</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -206,20 +206,20 @@
 		</TargetConnectableItemReference>
 		<Points>
 			<Point>
-				<X>180</X>
-				<Y>-150</Y>
+				<X>0</X>
+				<Y>0</Y>
 			</Point>
 			<Point>
-				<X>120</X>
-				<Y>-150</Y>
+				<X>-60</X>
+				<Y>0</Y>
 			</Point>
 		</Points>
 	</Connector>
 	<Connector>
 		<Id>1798842652814</Id>
 		<Name><![CDATA[connector6]]></Name>
-		<X>0</X>
-		<Y>0</Y>
+		<X>180</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -249,20 +249,20 @@
 		</TargetConnectableItemReference>
 		<Points>
 			<Point>
-				<X>80</X>
-				<Y>-150</Y>
+				<X>0</X>
+				<Y>0</Y>
 			</Point>
 			<Point>
-				<X>10</X>
-				<Y>-150</Y>
+				<X>-70</X>
+				<Y>0</Y>
 			</Point>
 		</Points>
 	</Connector>
 	<Connector>
 		<Id>1798842780830</Id>
 		<Name><![CDATA[connector8]]></Name>
-		<X>680</X>
-		<Y>-150</Y>
+		<X>780</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -304,8 +304,8 @@
 	<Connector>
 		<Id>1798842982765</Id>
 		<Name><![CDATA[connector5]]></Name>
-		<X>720</X>
-		<Y>-150</Y>
+		<X>820</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -347,8 +347,8 @@
 	<Connector>
 		<Id>1798842995871</Id>
 		<Name><![CDATA[connector7]]></Name>
-		<X>890</X>
-		<Y>-150</Y>
+		<X>990</X>
+		<Y>310</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
