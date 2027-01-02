@@ -12,6 +12,7 @@ package Medevac {
 
     part def MedevacSystem {
         attribute percentUrgentOnTime : Real;
+        attribute urgentFirst : Boolean;
         part dispatch : DispatchCenter;
         part helicopters : Helicopter[1..*];
         part mainHospital : Hospital;
@@ -25,6 +26,9 @@ package Medevac {
         attribute loadMin : Real;
         attribute inboundMin : Real;
         attribute handoffMin : Real;
+
+        // 3 urgent, 2 priority, 1 routine
+        attribute urgency : Integer;
 
         // Clock readings and the response time the model reports
         attribute requestedAt : Real;
@@ -131,6 +135,16 @@ package Medevac {
         ref part previous : Mission;
         require constraint { mission.startedAt >= previous.returnedAt }
     }
+    requirement def <'MOD-4'> UrgentPriority {
+        doc /* With urgent-first dispatch, a waiting urgent request shall go before waiting routine requests. */
+        subject mission : Mission;
+        // A routine request that is still waiting when the urgent one comes in
+        ref part routine : Mission;
+        assume constraint { mission.system.urgentFirst }
+        assume constraint { mission.urgency == 3 and routine.urgency == 1 }
+        assume constraint { routine.startedAt > mission.requestedAt }
+        require constraint { mission.startedAt <= routine.startedAt }
+    }
 
     // Verification cases
     verification def <'T1'> SingleMissionOpen {
@@ -166,6 +180,17 @@ package Medevac {
         objective {
             // MOD-3
             verify requirement occupancy : HelicopterOccupancy;
+        }
+    }
+    verification def <'T4'> ThreeMissionsUrgentFirst {
+        doc /* 3 calls, 1 helicopter, open, urgent first. Expected response time(s): routine 57.5, urgent 120.5, routine 186.5 min. */
+        subject mission : Mission;
+        assert constraint oneHelicopter { size(mission.system.helicopters) == 1 }
+        assert constraint teamOpen { notEmpty(mission.system.forwardTeam) }
+        assert constraint urgentFirstOn { mission.system.urgentFirst }
+        objective {
+            // MOD-4
+            verify requirement priority : UrgentPriority;
         }
     }
 }

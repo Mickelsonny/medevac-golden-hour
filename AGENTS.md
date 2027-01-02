@@ -24,16 +24,16 @@ MBSE study of military medical evacuation against the 60-minute "golden hour". S
 - `results/`: exported data and charts
 
 # Current goal
-M4: add urgency levels and the dispatch rule in AnyLogic. Done when T4 passes at 57.5, 120.5 and 186.5 min, and T1 to T3 still pass.
+M5: add random calls and times in AnyLogic. Done when T5 gives identical outputs for the same seed, T6 is within 5 points of the reference table, and T1 to T4 still pass.
 
 Done:
 - M1: a single mission in AnyLogic
 - M2: parameters, map coordinates and flight times (T1 and T2 pass)
 - M3: helicopter pool, return to base and queue (T3 passes)
+- M4: urgency levels and dispatch rule (T4 passes)
 
 Later milestones:
-- M5: random calls and times (T5, T6)
 - M6: outputs and one chart
 - M7: animated helicopters on a map (T1 to T6 still pass)
 
-The SysML has the SYS requirements, time budget, MOD-1 to MOD-3 and T1 to T3. MOD-4 to MOD-6 and T4 to T6 are left out on purpose; add each one alongside its test.
+The SysML has the SYS requirements, time budget, MOD-1 to MOD-4 and T1 to T4. MOD-5, MOD-6, T5 and T6 are left out on purpose; add each one alongside its test.

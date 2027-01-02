@@ -8,7 +8,7 @@ T1 to T4 use `testMode = true` and `variability = false`. Test calls arrive 1 mi
 | T1 | 1 call, 1 helicopter, forward team open | 57.5 min | 57.5 min | Y | c02e659 |
 | T2 | Same, forward team closed | 65.0 min | 65.0 min | Y | c02e659 |
 | T3 | 2 calls, 1 helicopter, open, first come | 57.5, then 121.5 min | 57.5, then 121.5 min | Y | d506d54 |
-| T4 | 3 calls, 1 helicopter, open, urgent first | Routine 57.5, urgent 120.5, routine 186.5 min | | | |
+| T4 | 3 calls, 1 helicopter, open, urgent first | Routine 57.5, urgent 120.5, routine 186.5 min | Routine 57.5, urgent 120.5, routine 186.5 min | Y | bbd01f7 |
 | T5 | Defaults, same fixed seed, run twice | Identical outputs | | | |
 | T6 | Defaults, 72 h, 100+ replications | Mean percent on time within 5 points of the reference table | | | |
 
